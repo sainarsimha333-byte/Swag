@@ -18,7 +18,7 @@ public class Y1 {
     }
 
     @Test(priority=1)
-    public void loginAndAddToCart() throws InterruptedException {
+    public void login() throws InterruptedException {
         driver.findElement(By.name("user-name")).sendKeys("error_user");
         driver.findElement(By.name("password")).sendKeys("secret_sauce");
         driver.findElement(By.cssSelector("input[type='submit']")).click();
@@ -42,7 +42,7 @@ public class Y1 {
     }
 
     @AfterSuite
-    public void close() {
+    public void quit() {
         driver.quit();
     }
 }
